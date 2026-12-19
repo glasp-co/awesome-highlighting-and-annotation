@@ -30,6 +30,7 @@ Every entry links to a public page or record that loaded when the list was writt
 ## Highlighting and annotation tools
 
 - [Glasp](https://glasp.co/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-highlighting) - Highlights web pages and web-hosted PDFs from browser extensions (Chrome, Safari, Firefox, Edge, Brave, Opera) and iOS and Android apps; exports to Markdown, Notion, Obsidian, Roam and Zotero.
+- [Highlighter](https://alapha888.github.io/muse-plugins/highlighter.html) - Microsoft Edge extension for highlighting web pages with notes; highlights are anchored by the quoted text plus surrounding context, stored only in the browser, and exportable to JSON, CSV and Markdown; freemium, with an optional one-time Pro tier.
 - [Hypothesis](https://web.hypothes.is/) - Social annotation platform for highlighting and commenting on web pages and other online content, with LMS integration; its web annotation client is open source (2-Clause BSD).
 - [Hypothesis client](https://github.com/hypothesis/client) - The open-source Hypothesis web annotation client, released under the 2-Clause BSD License.
 - [LiquidText](https://www.liquidtext.net/) - Document reading and annotation app for PDFs that runs on iPadOS, Windows 10 and macOS; proprietary.
