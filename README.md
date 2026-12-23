@@ -29,6 +29,7 @@ Every entry links to a public page or record that loaded when the list was writt
 
 ## Highlighting and annotation tools
 
+- [Book Conqueror](https://bookconqueror.com) - PDF reader for macOS that saves highlights and notes in the PDF file and exports them to Markdown, Obsidian, Logseq and Readwise; proprietary.
 - [Glasp](https://glasp.co/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-highlighting) - Highlights web pages and web-hosted PDFs from browser extensions (Chrome, Safari, Firefox, Edge, Brave, Opera) and iOS and Android apps; exports to Markdown, Notion, Obsidian, Roam and Zotero.
 - [Hypothesis](https://web.hypothes.is/) - Social annotation platform for highlighting and commenting on web pages and other online content, with LMS integration; its web annotation client is open source (2-Clause BSD).
 - [Hypothesis client](https://github.com/hypothesis/client) - The open-source Hypothesis web annotation client, released under the 2-Clause BSD License.
